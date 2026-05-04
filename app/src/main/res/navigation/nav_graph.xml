@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/generatorFragment"> <fragment
+    android:id="@+id/teamFragment"
+    android:name="ies.agora.fragments.TeamFragment"
+    android:label="Tu equipo"
+    tools:layout="@layout/fragment_team"/>
+
+    <fragment
+        android:id="@+id/pokedexFragment"
+        android:name="ies.agora.fragments.PokedexFragment"
+        android:label="Pokédex"
+        tools:layout="@layout/fragment_pokedex"/>
+
+    <fragment
+        android:id="@+id/generatorFragment"
+        android:name="ies.agora.fragments.GeneratorFragment"
+        android:label="Generador"
+        tools:layout="@layout/fragment_generator"/>
+
+    <fragment
+        android:id="@+id/detailsFragment"
+        android:name="ies.agora.fragments.DetailsFragment"
+        android:label="Detalles Pokémon"
+        tools:layout="@layout/fragment_detail"/>
+
+    <action
+        android:id="@+id/action_global_detailsFragment"
+        app:destination="@id/detailsFragment" />
+
+</navigation>
